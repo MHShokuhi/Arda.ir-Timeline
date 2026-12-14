@@ -4,42 +4,40 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<!-- Google fonts with Async -->
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Lalezar&display=swap">
-	<link rel="stylesheet" media="print" onload="this.onload=null;this.removeAttribute('media');" href="https://fonts.googleapis.com/css2?family=Lalezar&display=swap">
-<noscript>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lalezar&display=swap">
-</noscript>
-	<!-- Google fonts with Async -->
+	<!-- Self-hosted Lalezar font (see @font-face rules in css/style.css) -->
+	<link rel="preload" href="fonts/lalezar-arabic.woff2" as="font" type="font/woff2" crossorigin>
 	<title>تاریخچه وبگاه آردا</title>
 	<meta name="description" content="تاریخچه وبگاه آردا از پیش از شکل گیری تا به امروز به صورت تایم لاین" />
 	<meta property="og:title" content="تاریخچه وبگاه آردا" />
 	<meta property="og:type" content="website" />
 	<meta property="og:url" content="https://arda.ir/timeline/" />
-	<meta property="og:image" content="https://arda.ir/timeline/img/Arda-Timeline.png" />
+	<link rel="canonical" href="https://arda.ir/timeline/" />
+	<meta property="og:image" content="https://arda.ir/timeline/img/og-image.png" />
+	<meta property="og:image:width" content="1200" />
+	<meta property="og:image:height" content="630" />
+	<meta property="og:image:alt" content="تاریخچه وبگاه آردا" />
 	<meta property="og:locale" content="fa_IR">
+	<meta name="theme-color" content="#303e49" />
 	<meta property="og:description" content="تاریخچه وبگاه آردا از پیش از شکل گیری تا به امروز به صورت تایم لاین">
 	<meta property="og:site_name" content="آردا، دنیای تالکین">
-	<meta name="twitter:card" content="summary">
+	<meta name="twitter:card" content="summary_large_image">
 	<meta name="twitter:description" content="تاریخچه وبگاه آردا از پیش از شکل گیری تا به امروز به صورت تایم لاین">
 	<meta name="twitter:title" content="تاریخچه وبگاه آردا">
 	<meta name="twitter:site" content="@ardadotir">
-	<meta name="twitter:image" content="https://arda.ir/timeline/img/Arda-Timeline.png" />
+	<meta name="twitter:image" content="https://arda.ir/timeline/img/og-image.png" />
+	<meta name="twitter:image:alt" content="تاریخچه وبگاه آردا" />
 	
 	<link rel="icon" type="image/png" href="img/logo-32.png" sizes="32x32">
 	<link rel="icon" type="image/png" href="img/logo-192.png" sizes="192x192">
 	<link rel="apple-touch-icon" sizes="180x180" href="img/logo-180.png">
-	<meta name="msapplication-TileImage" content="img/logo-270.png" />
 
 	<link rel="stylesheet" href="css/reset.css">
 	<link rel="stylesheet" href="css/style.css">
 	
 </head>
 
-<body>
-	<header>
+<body id="top">
+	<header dir="rtl">
 		<div class="cd-nugget-info">
 			<a href="https://arda.ir/">
 				<span>
@@ -56,16 +54,17 @@
 		<h1>تاریخچه وب‌گاه آردا</h1>
 	</header>
 
-<div class="info-head">
-<div class="info-help">˅ برای بستن کلیک کنید ˅</div>
-<input type="checkbox"  id="spoiler2" checked /> 
-	<label for="spoiler2" >پیش درآمد</label>
+<div class="info-head" dir="rtl">
+<div class="info-help">˅ برای باز و بسته کردن کلیک کنید ˅</div>
+<details class="info-details" open>
+	<summary>پیش درآمد</summary>
 	<div class="spoiler">
 	<div class="info-text">
 همه چیز با فعالیت علاقه‌مندان به داستان های تالکین در وبلاگ‌ها شروع شد. در حدود سال ١٣٨٠ وبلاگ های مختلفی مرتبط با رشته افسانه تالکین به وجود آمده بود که هر کدام به نوعی در حال فعالیت بودند. در پایان سال ١٣٨١، به واسطه یک پست در یک وبلاگ، اسباب آشنایی و دوستی دو تن از بنیانگذاران آردا (آرون و رینگیتور) فراهم شد. با فراگیر شدن علاقه‌مندی به دنیای تالکین به واسطه وبلاگ‌های مختلف، چاپ ترجمه کتاب‌ها و پیشنهاد رضا علیزاده برای ایجاد سایتی جامع برای رشته افسانه تالکین، دو سایت در این راستا ایجاد شد، یکی ناروگ (narog.com) توسط آرون و دیگری حلقه (ringator.com) توسط رینگیتور؛ که در نهایت با توصیه رضا علیزاده، قرار بر این شد که هر دو سایت تحت نام آردا ادغام گردند؛ در این میان اله سار به جمع این طرفداران رشته افسانه پیوست. کار پشت صحنه برای آردا از پاییز ١٣٨٣ با همکاری یک طرفدار دیگر رشته افسانه، منداس، که مسئولیت برنامه نویسی را به عهده داشت، آغاز شد. زمان میان تصمیم و بازگشایی آردا برای عموم، صرف ترجمه و نگارش مقاله و آماده سازی قسمت های مختلف سایت، چه از کد و چه گرافیکی شد. در ادامه، تاریخچه‌ای از فعالیتی که بیش از ١٥ سال است توسط طرفداران رشته افسانه تالکین ادامه دارد، آمده است:
 	</div>
 	</div>
-</div> 
+</details>
+</div>
 
 <ul class="timeline">
 <!-- Item -->
@@ -160,7 +159,7 @@
     <div class="direction-r">
       <div class="flag-wrapper">
         <span class="hexa"></span>
-        <span class="flag">Arda.ir آزاد شدن دامنه</span>
+        <span class="flag"><bdi>Arda.ir</bdi> آزاد شدن دامنه</span>
         <span class="time-wrapper"><span class="time">اوایل زمستان ١٣٨٦</span></span>
       </div>
       <div class="desc">همزمان با آزاد شدن دامنه سایت آردا و گرفته شدن دوباره آن توسط اله سار برای جلوگیری از دست رفتن دامنه</div>
@@ -511,10 +510,10 @@
     <div class="direction-r">
       <div class="flag-wrapper">
         <span class="hexa"></span>
-        <span class="flag">BFME اولین دوره مسابقات</span>
+        <span class="flag"><bdi>BFME</bdi> اولین دوره مسابقات</span>
         <span class="time-wrapper"><span class="time">١٠ تیر ١٣٩٣</span></span>
       </div>
-      <div class="desc">برگزاری اولین دوره مسابقه بازی های استراتژیک ارباب حلقه ها  و اعلام برندگان در پنجم شهریور ماه<br>Battle for Middle-Earth II & RotWK</div>
+      <div class="desc">برگزاری اولین دوره مسابقه بازی های استراتژیک ارباب حلقه ها  و اعلام برندگان در پنجم شهریور ماه<br><span dir="ltr">Battle for Middle-Earth II &amp; RotWK</span></div>
     </div>
   </li>
   <!-- Item -->
@@ -533,72 +532,6 @@
     <div class="direction-r">
       <div class="flag-wrapper">
         <span class="hexa"></span>
-        <span class="flag">ترجمه فصلی از کتاب تاریخ سرزمین میانه</span>
-        <span class="time-wrapper"><span class="time">٩ مرداد ١٣٩٣</span></span>
-      </div>
-      <div class="desc">ترجمه سایت آردا از داستان «مباحثه فین‌رود و آندرت» برگرفته از فصل چهارم جلد دهم کتاب تاریخ سرزمین میانه <br><br> <a href="https://arda.ir/the-debate-of-finrod-and-andreth/" target="_blank" rel="noopener">دانلود این داستان</a></div>
-    </div>
-  </li>
-<!-- Item -->
-  <li>
-    <div class="direction-l">
-      <div class="flag-wrapper">
-        <span class="hexa"></span>
-        <span class="flag">ترجمه بخشی از کتاب تاریخ سرزمین میانه</span>
-        <span class="time-wrapper"><span class="time">٢٠ مرداد ١٣٩٣</span></span>
-      </div>
-      <div class="desc">ترجمه سایت آردا از «افسانه بیدار شدن کوئندی» برگرفته از بخش چهارم جلد یازدهم کتاب تاریخ سرزمین میانه <br><br> <a href="https://arda.ir/the-legend-of-the-awaking-of-the-quendi-cuivienyarna/" target="_blank" rel="noopener">دانلود این داستان</a></div>
-    </div>
-  </li>
-<!-- Item -->
-  <li>
-    <div class="direction-r">
-      <div class="flag-wrapper">
-        <span class="hexa"></span>
-        <span class="flag">مراسم شبی با تالکین</span>
-        <span class="time-wrapper"><span class="time">١٤ شهریور ١٣٩٣</span></span>
-      </div>
-      <div class="desc">مراسم شبی با تالکین و جشن تولد سایت آردا با همکاری شهر کتاب پارس و حضور رضا علیزاده و مراد فرهاد پور <br><br> <a href="https://arda.ir/tolkienian-event-and-arda-10th-anniversary-report/" target="_blank" rel="noopener">مشاهده گزارش این مراسم</a></div>
-    </div>
-  </li>
-<!-- Item -->
-  <li>
-    <div class="direction-l">
-      <div class="flag-wrapper">
-        <span class="hexa"></span>
-        <span class="flag">مجموعه مسابقات تشویقی کاربران</span>
-        <span class="time-wrapper"><span class="time">١٤ مهر ١٣٩٣</span></span>
-      </div>
-      <div class="desc">شروع برگزاری مجموعه مسابقات «جایزه گوهر آرکن – شاه زیر کوه» برای کاربران فعال <br><br> پایان یافته پس از ١٢ دوره در تاریخ ١٢ خرداد ٩٥</div>
-    </div>
-  </li>
-<!-- Item -->
-  <li>
-    <div class="direction-r">
-      <div class="flag-wrapper">
-        <span class="hexa"></span>
-        <span class="flag">زیرنویس نسخه اکستندد هابیت ٢</span>
-        <span class="time-wrapper"><span class="time">٢ آبان ١٣٩٣</span></span>
-      </div>
-      <div class="desc">انتشار زیرنویس فارسی آردا برای نسخه اکستندد فیلم هابیت: برهوت اسماگ <br><br> <a href="https://arda.ir/hobbit-desolation-of-smaug-extended-edition-subtitle/" target="_blank" rel="noopener">دانلود زیرنویس نسخه اکستندد هابیت: برهوت اسماگ</a></div>
-    </div>
-  </li>
-<!-- Item -->
-  <li>
-    <div class="direction-l">
-      <div class="flag-wrapper">
-        <span class="hexa"></span>
-        <span class="flag">دورهمی آردایی</span>
-        <span class="time-wrapper"><span class="time">٢٩ آبان ١٣٩٣</span></span>
-      </div>
-      <div class="desc">دورهمی برخی از اعضا در پارک ملت مشهد</div>
-    </div>
-  </li>
-<!-- Item -->
-  <li>
-    <div class="direction-r">
-      <div class="flag-wrapper">
-        <span class="hexa"></span>
         <span class="flag">ترجمه کتاب آهنگری از ووتن بزرگ</span>
         <span class="time-wrapper"><span class="time">٧ مرداد ١٣٩٣</span></span>
       </div>
@@ -610,10 +543,76 @@
     <div class="direction-l">
       <div class="flag-wrapper">
         <span class="hexa"></span>
+        <span class="flag">ترجمه فصلی از کتاب تاریخ سرزمین میانه</span>
+        <span class="time-wrapper"><span class="time">٩ مرداد ١٣٩٣</span></span>
+      </div>
+      <div class="desc">ترجمه سایت آردا از داستان «مباحثه فین‌رود و آندرت» برگرفته از فصل چهارم جلد دهم کتاب تاریخ سرزمین میانه <br><br> <a href="https://arda.ir/the-debate-of-finrod-and-andreth/" target="_blank" rel="noopener">دانلود این داستان</a></div>
+    </div>
+  </li>
+<!-- Item -->
+  <li>
+    <div class="direction-r">
+      <div class="flag-wrapper">
+        <span class="hexa"></span>
+        <span class="flag">ترجمه بخشی از کتاب تاریخ سرزمین میانه</span>
+        <span class="time-wrapper"><span class="time">٢٠ مرداد ١٣٩٣</span></span>
+      </div>
+      <div class="desc">ترجمه سایت آردا از «افسانه بیدار شدن کوئندی» برگرفته از بخش چهارم جلد یازدهم کتاب تاریخ سرزمین میانه <br><br> <a href="https://arda.ir/the-legend-of-the-awaking-of-the-quendi-cuivienyarna/" target="_blank" rel="noopener">دانلود این داستان</a></div>
+    </div>
+  </li>
+<!-- Item -->
+  <li>
+    <div class="direction-l">
+      <div class="flag-wrapper">
+        <span class="hexa"></span>
+        <span class="flag">مراسم شبی با تالکین</span>
+        <span class="time-wrapper"><span class="time">١٤ شهریور ١٣٩٣</span></span>
+      </div>
+      <div class="desc">مراسم شبی با تالکین و جشن تولد سایت آردا با همکاری شهر کتاب پارس و حضور رضا علیزاده و مراد فرهاد پور <br><br> <a href="https://arda.ir/tolkienian-event-and-arda-10th-anniversary-report/" target="_blank" rel="noopener">مشاهده گزارش این مراسم</a></div>
+    </div>
+  </li>
+<!-- Item -->
+  <li>
+    <div class="direction-r">
+      <div class="flag-wrapper">
+        <span class="hexa"></span>
+        <span class="flag">مجموعه مسابقات تشویقی کاربران</span>
+        <span class="time-wrapper"><span class="time">١٤ مهر ١٣٩٣</span></span>
+      </div>
+      <div class="desc">شروع برگزاری مجموعه مسابقات «جایزه گوهر آرکن – شاه زیر کوه» برای کاربران فعال <br><br> پایان یافته پس از ١٢ دوره در تاریخ ١٢ خرداد ٩٥</div>
+    </div>
+  </li>
+<!-- Item -->
+  <li>
+    <div class="direction-l">
+      <div class="flag-wrapper">
+        <span class="hexa"></span>
+        <span class="flag">زیرنویس نسخه اکستندد هابیت ٢</span>
+        <span class="time-wrapper"><span class="time">٢ آبان ١٣٩٣</span></span>
+      </div>
+      <div class="desc">انتشار زیرنویس فارسی آردا برای نسخه اکستندد فیلم هابیت: برهوت اسماگ <br><br> <a href="https://arda.ir/hobbit-desolation-of-smaug-extended-edition-subtitle/" target="_blank" rel="noopener">دانلود زیرنویس نسخه اکستندد هابیت: برهوت اسماگ</a></div>
+    </div>
+  </li>
+<!-- Item -->
+  <li>
+    <div class="direction-r">
+      <div class="flag-wrapper">
+        <span class="hexa"></span>
         <span class="flag">طرح مطالعه همگانی کتب تالکین</span>
         <span class="time-wrapper"><span class="time">٢٤ آبان ١٣٩٣</span></span>
       </div>
       <div class="desc">شروع طرح ادامه دار مطالعه همگانی کتب تالکین، همزمان با هفته کتاب و کتابخوانی</div>
+    </div>
+  </li>
+<!-- Item -->
+  <li>
+    <div class="direction-l">
+      <div class="flag-wrapper">
+        <span class="hexa"></span>
+        <span class="flag">دورهمی آردایی</span>
+        <span class="time-wrapper"><span class="time">٢٩ آبان ١٣٩٣</span></span>
+      </div>
+      <div class="desc">دورهمی برخی از اعضا در پارک ملت مشهد</div>
     </div>
   </li>
 <!-- Item -->
@@ -698,10 +697,10 @@
     <div class="direction-l">
       <div class="flag-wrapper">
         <span class="hexa"></span>
-        <span class="flag">BFME دومین دوره مسابقات</span>
+        <span class="flag"><bdi>BFME</bdi> دومین دوره مسابقات</span>
         <span class="time-wrapper"><span class="time">١٣ تیر ١٣٩٤</span></span>
       </div>
-      <div class="desc">برگزاری دومین دوره مسابقه بازی های استراتژیک ارباب حلقه ها  و اعلام برندگان در یازدهم شهریور ماه<br>Battle for Middle-Earth II & RotWK</div>
+      <div class="desc">برگزاری دومین دوره مسابقه بازی های استراتژیک ارباب حلقه ها  و اعلام برندگان در یازدهم شهریور ماه<br><span dir="ltr">Battle for Middle-Earth II &amp; RotWK</span></div>
     </div>
   </li>
   <!-- Item -->
@@ -753,10 +752,10 @@
     <div class="direction-r">
       <div class="flag-wrapper">
         <span class="hexa"></span>
-        <span class="flag">دورهمی آردایی در مشهد</span>
-        <span class="time-wrapper"><span class="time">٢٣ مهر ١٣٩٤</span></span>
+        <span class="flag">بازگشایی سایت</span>
+        <span class="time-wrapper"><span class="time">٣ مهر ١٣٩٤</span></span>
       </div>
-      <div class="desc">دورهمی برخی از اعضای ساکن مشهد</div>
+      <div class="desc">شروع دفتر چهارم تالارهای شورای ماهاناکسار به همراه دسته بندی و تالارهای جدید</div>
     </div>
   </li>
 <!-- Item -->
@@ -764,10 +763,10 @@
     <div class="direction-l">
       <div class="flag-wrapper">
         <span class="hexa"></span>
-        <span class="flag">بازگشایی سایت</span>
-        <span class="time-wrapper"><span class="time">٣ مهر ١٣٩٤</span></span>
+        <span class="flag">دورهمی آردایی در مشهد</span>
+        <span class="time-wrapper"><span class="time">٢٣ مهر ١٣٩٤</span></span>
       </div>
-      <div class="desc">شروع دفتر چهارم تالارهای شورای ماهاناکسار به همراه دسته بندی و تالارهای جدید</div>
+      <div class="desc">دورهمی برخی از اعضای ساکن مشهد</div>
     </div>
   </li>
 <!-- Item -->
@@ -906,10 +905,10 @@
     <div class="direction-r">
       <div class="flag-wrapper">
         <span class="hexa"></span>
-        <span class="flag">گردهمایی در مراسم عصری با رضا علیزاده</span>
-        <span class="time-wrapper"><span class="time">٣٠ آذر ١٣٩٦</span></span>
+        <span class="flag">عصری با رضا علیزاده و سید ابراهیم تقوی</span>
+        <span class="time-wrapper"><span class="time">٢٤ آذر ١٣٩٦</span></span>
       </div>
-      <div class="desc">گردهمایی اعضای آردا در مراسم «عصری با رضا علیزاده» در شهر کتاب پاسداران <br><br> <a href="https://arda.ir/reza-alizadeh-in-pasdaran-book-city/" target="_blank" rel="noopener">لینک خبر</a></div>
+      <div class="desc">برگزاری مراسم دوستانه دورهمی آردایی «عصری با رضا علیزاده و سید ابراهیم تقوی» در کافه زهیر <br><br> <a href="https://arda.ir/gathering-with-reza-alizade-and-ebrahim-taghavi/" target="_blank" rel="noopener">مشاهده گزارش مراسم و تصاویر</a></div>
     </div>
   </li>
 <!-- Item -->
@@ -917,10 +916,10 @@
     <div class="direction-l">
       <div class="flag-wrapper">
         <span class="hexa"></span>
-        <span class="flag">عصری با رضا علیزاده و سید ابراهیم تقوی</span>
-        <span class="time-wrapper"><span class="time">٢٤ آذر ١٣٩٦</span></span>
+        <span class="flag">گردهمایی در مراسم عصری با رضا علیزاده</span>
+        <span class="time-wrapper"><span class="time">٣٠ آذر ١٣٩٦</span></span>
       </div>
-      <div class="desc">برگزاری مراسم دوستانه دورهمی آردایی «عصری با رضا علیزاده و سید ابراهیم تقوی» در کافه زهیر <br><br> <a href="https://arda.ir/gathering-with-reza-alizade-and-ebrahim-taghavi/" target="_blank" rel="noopener">مشاهده گزارش مراسم و تصاویر</a></div>
+      <div class="desc">گردهمایی اعضای آردا در مراسم «عصری با رضا علیزاده» در شهر کتاب پاسداران <br><br> <a href="https://arda.ir/reza-alizadeh-in-pasdaran-book-city/" target="_blank" rel="noopener">لینک خبر</a></div>
     </div>
   </li>
 <!-- Item -->
@@ -1162,7 +1161,7 @@
         <span class="flag">زیرنویس مستند پژوهشی درباره تالکین</span>
         <span class="time-wrapper"><span class="time">۳۰ اسفند ۱۳۹۹</span></span>
       </div>
-      <div class="desc">مستندی ناب و دیدنی با نام J.R.R.T.: A Film Portrait of J.R.R. Tolkien که در سال ۱۹۹۶ انتشار یافته بود و توسط جودی دِنچ روایت می‌شود.<br> این مستند منحصربه‌فرد، شامل نکاتی کمتر شنیده شده ولی دارای اهمیت بسیار، سعی دارد با کنکاش در زندگی و آثار جان رونالد روئل تالکین، با کمک فرزندان او، دوستان، آشنایان، اساتید دانشگاهی و محققین برجسته، و حتی ملکه دانمارک، پرده از موضوعاتی جذاب نظیر چگونگی ساخت داستان، فلسفه، دلیل ماندگاری آنها و درس‌های آن بردارد. <br><br> <a href="https://arda.ir/a-film-portrait-of-jrr-tolkien/" target="_blank" rel="noopener">مشاهده این مستند به صورت آنلاین یا دانلود از آپارات</a></div>
+      <div class="desc">مستندی ناب و دیدنی با نام <span dir="ltr">J.R.R.T.: A Film Portrait of J.R.R. Tolkien</span> که در سال ۱۹۹۶ انتشار یافته بود و توسط جودی دِنچ روایت می‌شود.<br> این مستند منحصربه‌فرد، شامل نکاتی کمتر شنیده شده ولی دارای اهمیت بسیار، سعی دارد با کنکاش در زندگی و آثار جان رونالد روئل تالکین، با کمک فرزندان او، دوستان، آشنایان، اساتید دانشگاهی و محققین برجسته، و حتی ملکه دانمارک، پرده از موضوعاتی جذاب نظیر چگونگی ساخت داستان، فلسفه، دلیل ماندگاری آنها و درس‌های آن بردارد. <br><br> <a href="https://arda.ir/a-film-portrait-of-jrr-tolkien/" target="_blank" rel="noopener">مشاهده این مستند به صورت آنلاین یا دانلود از آپارات</a></div>
     </div>
   </li>
   <!-- Item -->
@@ -1471,7 +1470,7 @@
         <span class="flag">مسدود شدن صفحه اینستاگرام آردا</span>
         <span class="time-wrapper"><span class="time">۲۱ شهریور ۱۴۰۱</span></span>
       </div>
-      <div class="desc">‌مسدود شدن صفحه اینستاگرام آردا به دلایل اعلام کپی‌رایت با ارسال تصاویر سریال! متأسفانه مکاتبات طولانی با اینستاگرام نتیجه نداد و صفحه نخست اینستاگرام آردا پس از بیش از 7 سال فعالیت برای همیشه از دست رفت. <br><br> <a href="https://instagram.com/ardadotir/" target="_blank" rel="nofollow noopener">صفحه اینستاگرام جدید آردا ardadotir@</a></div>
+      <div class="desc">‌مسدود شدن صفحه اینستاگرام آردا به دلایل اعلام کپی‌رایت با ارسال تصاویر سریال! متأسفانه مکاتبات طولانی با اینستاگرام نتیجه نداد و صفحه نخست اینستاگرام آردا پس از بیش از 7 سال فعالیت برای همیشه از دست رفت. <br><br> <a href="https://instagram.com/ardadotir/" target="_blank" rel="nofollow noopener">صفحه اینستاگرام جدید آردا <bdi>ardadotir@</bdi></a></div>
     </div>
   </li>
 <!-- Item -->
@@ -1577,7 +1576,7 @@
 
 </ul>
   
-	<footer>
+	<footer dir="rtl">
     <a href="https://arda.ir" rel="noopener">
     <img src="img/footer-logo.png" width='60' height='60' alt='آردا، دنیای تالکین' title="آردا، دنیای تالکین">
     </a>
@@ -1585,7 +1584,7 @@
 	
 	<div class="credit"><a href="https://github.com/MHShokuhi/Arda.ir-Timeline" target="_blank" rel="nofollow noopener" title="رفتن به صفحه سازنده">GitHub</a></div>
 	
-<a href="#" class="cd-top js-cd-top">رفتن به بالا</a>	
+<a href="#top" class="cd-top js-cd-top" dir="rtl" aria-label="رفتن به بالا">رفتن به بالا</a>	
 <script src="js/main.js"></script> <!-- Resource JavaScript -->
 </body>
 </html>
