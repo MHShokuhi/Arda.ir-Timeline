@@ -7,7 +7,16 @@ Timeline code is based on Krishna Babu work at http://codepen.io/krishnab/pen/OP
 
 Back to top button is based on Claudia Romano work at https://github.com/CodyHouse/back-to-top
 
-Using Lalezar font by Borna Izadpanah (https://github.com/BornaIz) https://fonts.google.com/specimen/Lalezar — self-hosted woff2 subsets in `fonts/`
+Using Lalezar font by Borna Izadpanah (https://github.com/BornaIz) https://fonts.google.com/specimen/Lalezar — self-hosted woff2 subsets in `fonts/` (SIL OFL 1.1, see `fonts/OFL.txt`)
+
+## Project structure
+
+- `index.html` — intro and the full timeline; no build step
+- `css/` — `reset.css` and `style.css` (including the `@font-face` rules)
+- `js/main.js` — back-to-top behavior
+- `fonts/`, `img/` — self-hosted assets
+- `scripts/validate.py` — static checks, also run by CI
+- `css/index.php`, `js/index.php`, `img/index.php` — PHP stubs that output nothing, used as directory-index guards against Apache directory listings
 
 ## Adding an event
 
@@ -15,7 +24,7 @@ Events live in `index.html` inside `<ul class="timeline">`, in chronological ord
 
 1. Insert it at the right chronological position — not just at the end of the file.
 2. Use the opposite `direction-*` class of the item before it (`direction-r` / `direction-l` must strictly alternate).
-3. Fill in title (`.flag`), date (`.time`), and description (`.desc`, optional). External links open in a new tab: `target="_blank" rel="noopener"`.
+3. Fill in title (`.flag`), date (`.time`), and description (`.desc`, optional). External links open in a new tab: `target="_blank" rel="noopener"` (add `nofollow` for social links).
 
 Template:
 
@@ -33,10 +42,34 @@ Template:
   </li>
 ```
 
+## Local preview
+
+Open `index.html` in a browser, or serve the folder:
+
+```
+python -m http.server 8000
+```
+
+then open http://localhost:8000. The page works without JavaScript; `js/main.js` only powers the back-to-top button.
+
+## Checks
+
 Before committing, run the checks (same ones CI runs):
 
 ```
 python3 scripts/validate.py
 ```
 
-Open `index.html` in a browser to preview.
+On Windows use `python scripts/validate.py`.
+
+The validator checks markup nesting, duplicate ids, timeline item structure, strict `direction-r`/`direction-l` alternation, chronological order of `.time` dates, `target="_blank"` rel attributes, local file references, mixed digit scripts inside one number, and `dir="rtl"` on `<html>`.
+
+## Deployment
+
+Static files. The site is served at https://arda.ir/timeline/; deploy only the public files (`index.html`, `css/`, `js/`, `fonts/`, `img/`) to the web root, not `.git/`, `.github/` or `scripts/`.
+
+## License
+
+- Code: MIT, see `LICENSE` (Copyright (c) 2018 Mohammad H.)
+- Lalezar font: SIL OFL 1.1, see `fonts/OFL.txt`
+- Site content (Persian text and images): © Arda.ir unless stated otherwise

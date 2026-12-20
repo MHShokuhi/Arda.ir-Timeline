@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fa-IR" prefix="og: http://ogp.me/ns#">
+<html lang="fa-IR" dir="rtl" prefix="og: http://ogp.me/ns#">
 
 <head>
 	<meta charset="UTF-8">
@@ -15,6 +15,7 @@
 	<meta property="og:image" content="https://arda.ir/timeline/img/og-image.png" />
 	<meta property="og:image:width" content="1200" />
 	<meta property="og:image:height" content="630" />
+	<meta property="og:image:type" content="image/png" />
 	<meta property="og:image:alt" content="تاریخچه وبگاه آردا" />
 	<meta property="og:locale" content="fa_IR">
 	<meta name="theme-color" content="#303e49" />
@@ -37,24 +38,23 @@
 </head>
 
 <body id="top">
-	<header dir="rtl">
+	<a class="skip-link" href="#main">پرش به محتوای اصلی</a>
+	<header>
 		<div class="cd-nugget-info">
 			<a href="https://arda.ir/">
 				<span>
-					<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="16px" height="16px" viewBox="0 0 16 16" style="enable-background:new 0 0 16 16;" xml:space="preserve">
-						<style type="text/css">
-							.cd-nugget-info-arrow{fill:#383838;}
-						</style>
+					<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
 						<polygon class="cd-nugget-info-arrow" points="15,7 4.4,7 8.4,3 7,1.6 0.6,8 0.6,8 0.6,8 7,14.4 8.4,13 4.4,9 15,9 "/>
 					</svg>
 				</span>
 				بازگشت به صفحه اول سایت
 			</a>
-		</div> <!-- cd-nugget-info -->
-		<h1>تاریخچه وب‌گاه آردا</h1>
+		</div>
+		<h1 tabindex="-1">تاریخچه وب‌گاه آردا</h1>
 	</header>
 
-<div class="info-head" dir="rtl">
+<main id="main" tabindex="-1">
+<div class="info-head">
 <div class="info-help">˅ برای باز و بسته کردن کلیک کنید ˅</div>
 <details class="info-details" open>
 	<summary>پیش درآمد</summary>
@@ -66,7 +66,8 @@
 </details>
 </div>
 
-<ul class="timeline">
+<h2 id="timeline-heading" class="visually-hidden">تایم‌لاین رویدادها</h2>
+<ul class="timeline" role="list" aria-labelledby="timeline-heading">
 <!-- Item -->
   <li>
     <div class="direction-r">
@@ -137,7 +138,7 @@
     <div class="direction-r">
       <div class="flag-wrapper">
         <span class="hexa"></span>
-        <span class="flag">بسته شدن دسترسی کاربران  به آردا</span>
+        <span class="flag">بسته شدن دسترسی کاربران به آردا</span>
         <span class="time-wrapper"><span class="time">اواخر اسفند ١٣٨٥</span></span>
       </div>
       <div class="desc">به علت مشکلات امنیتی و به روز رسانی کلی سیستم ها</div>
@@ -159,7 +160,7 @@
     <div class="direction-r">
       <div class="flag-wrapper">
         <span class="hexa"></span>
-        <span class="flag"><bdi>Arda.ir</bdi> آزاد شدن دامنه</span>
+        <span class="flag"><bdi lang="en">Arda.ir</bdi> آزاد شدن دامنه</span>
         <span class="time-wrapper"><span class="time">اوایل زمستان ١٣٨٦</span></span>
       </div>
       <div class="desc">همزمان با آزاد شدن دامنه سایت آردا و گرفته شدن دوباره آن توسط اله سار برای جلوگیری از دست رفتن دامنه</div>
@@ -173,7 +174,7 @@
         <span class="flag">تولید محتوا در پشت صحنه</span>
         <span class="time-wrapper"><span class="time">سال ١٣٨٧</span></span>
       </div>
-      <div class="desc">:کار بر روی بهبود آرشیو و بخش های جدید سایت نظیر <br><br> <a href="https://arda.ir/encyclopediaofarda/" target="_blank" rel="noopener">فرهنگنامه</a>، <a href="https://arda.ir/atlas/" target="_blank" rel="noopener">نقشه تعاملی دوران سوم</a>، <a href="https://arda.ir/tolkientour/" target="_blank" rel="noopener">گذار تالکین</a> و تقویم آردا </div>
+      <div class="desc">کار بر روی بهبود آرشیو و بخش های جدید سایت نظیر <br><br> <a href="https://arda.ir/encyclopediaofarda/" target="_blank" rel="noopener">فرهنگنامه</a>، <a href="https://arda.ir/atlas/" target="_blank" rel="noopener">نقشه تعاملی دوران سوم</a>، <a href="https://arda.ir/tolkientour/" target="_blank" rel="noopener">گذار تالکین</a> و تقویم آردا </div>
     </div>
   </li>
 <!-- Item -->
@@ -225,7 +226,7 @@
       <div class="flag-wrapper">
         <span class="hexa"></span>
         <span class="flag">بازگشایی تالار گفتگو</span>
-        <span class="time-wrapper"><span class="time">٨ دی ٨٨</span></span>
+        <span class="time-wrapper"><span class="time">٨ دی ١٣٨٨</span></span>
       </div>
       <div class="desc">پس از تفکیک پست ها به شکل مناسب و اعمال تغییرات <br><br> <a href="https://arda.ir/mahanaxar-reloaded/" target="_blank" rel="noopener">مشاهده توضیحات</a></div>
     </div>
@@ -348,7 +349,7 @@
         <span class="flag">افتتاح سایت وستروس</span>
         <span class="time-wrapper"><span class="time">٢٨ مهر ١٣٩١</span></span>
       </div>
-      <div class="desc">افتتاح سایت وستروس پس از سلسه بحث‌های مرتبط با مجموعه کتاب‌های نغمه ای از یخ و آتش در یکی از تاپیک‌ها و پیشنهاد ساخت سایتی جداگانه با محوریت این اثر فانتزی در بخش نمایه ها که با مدیریت اعضای آردا رونمایی شد و تا به امروز در حال فعالیت است - <a href="https://westeros.ir" rel="noopener" target="_blank">مراجعه به سایت وستروس</a></div>
+      <div class="desc">افتتاح سایت وستروس پس از سلسله بحث‌های مرتبط با مجموعه کتاب‌های نغمه ای از یخ و آتش در یکی از تاپیک‌ها و پیشنهاد ساخت سایتی جداگانه با محوریت این اثر فانتزی در بخش نمایه ها که با مدیریت اعضای آردا رونمایی شد و تا به امروز در حال فعالیت است - <a href="https://westeros.ir" rel="noopener" target="_blank">مراجعه به سایت وستروس</a></div>
     </div>
   </li>
 <!-- Item -->
@@ -447,7 +448,7 @@
         <span class="flag">انتشار اولین شماره از مجله</span>
         <span class="time-wrapper"><span class="time">٧ بهمن ١٣٩٢</span></span>
       </div>
-      <div class="desc">انتشار اولین شماره از مجله اینترنتی وب‌گاه آردا که با نام «آردا کوئنتا» شناخته می‌شود که پس از انتشار ٢٢ شماره در مورخ ٢۷ اسفند ۱۳۹۶ به کار خود پایان داد <br><br> <a href="https://arda.ir/ardaquenta/" target="_blank" rel="noopener">دانلود تمامی مجله‌های منتشر شده</a></div>
+      <div class="desc">انتشار اولین شماره از مجله اینترنتی وب‌گاه آردا که با نام «آردا کوئنتا» شناخته می‌شود که پس از انتشار ۲۲ شماره در مورخ ۲۷ اسفند ۱۳۹۶ به کار خود پایان داد <br><br> <a href="https://arda.ir/ardaquenta/" target="_blank" rel="noopener">دانلود تمامی مجله‌های منتشر شده</a></div>
     </div>
   </li>
 <!-- Item -->
@@ -510,10 +511,10 @@
     <div class="direction-r">
       <div class="flag-wrapper">
         <span class="hexa"></span>
-        <span class="flag"><bdi>BFME</bdi> اولین دوره مسابقات</span>
+        <span class="flag">اولین دوره مسابقات <bdi lang="en">BFME</bdi></span>
         <span class="time-wrapper"><span class="time">١٠ تیر ١٣٩٣</span></span>
       </div>
-      <div class="desc">برگزاری اولین دوره مسابقه بازی های استراتژیک ارباب حلقه ها  و اعلام برندگان در پنجم شهریور ماه<br><span dir="ltr">Battle for Middle-Earth II &amp; RotWK</span></div>
+      <div class="desc">برگزاری اولین دوره مسابقه بازی های استراتژیک ارباب حلقه ها و اعلام برندگان در پنجم شهریور ماه<br><span dir="ltr" lang="en">Battle for Middle-Earth II &amp; RotWK</span></div>
     </div>
   </li>
   <!-- Item -->
@@ -697,10 +698,10 @@
     <div class="direction-l">
       <div class="flag-wrapper">
         <span class="hexa"></span>
-        <span class="flag"><bdi>BFME</bdi> دومین دوره مسابقات</span>
+        <span class="flag">دومین دوره مسابقات <bdi lang="en">BFME</bdi></span>
         <span class="time-wrapper"><span class="time">١٣ تیر ١٣٩٤</span></span>
       </div>
-      <div class="desc">برگزاری دومین دوره مسابقه بازی های استراتژیک ارباب حلقه ها  و اعلام برندگان در یازدهم شهریور ماه<br><span dir="ltr">Battle for Middle-Earth II &amp; RotWK</span></div>
+      <div class="desc">برگزاری دومین دوره مسابقه بازی های استراتژیک ارباب حلقه ها و اعلام برندگان در یازدهم شهریور ماه<br><span dir="ltr" lang="en">Battle for Middle-Earth II &amp; RotWK</span></div>
     </div>
   </li>
   <!-- Item -->
@@ -744,7 +745,7 @@
         <span class="flag">تعطیلی موقت برنامه ریزی شده</span>
         <span class="time-wrapper"><span class="time">٢٥ شهریور ١٣٩٤</span></span>
       </div>
-      <div class="desc">بسته شدن دسترسی عمومی کاربران به تمامی قسمت های سایت برای به تعمیرات و روزرسانی اساسی اسکریپت فروم</div>
+      <div class="desc">بسته شدن دسترسی عمومی کاربران به تمامی قسمت های سایت برای تعمیرات و به‌روزرسانی اساسی اسکریپت فروم</div>
     </div>
   </li>
 <!-- Item -->
@@ -1015,7 +1016,7 @@
     <div class="direction-r">
       <div class="flag-wrapper">
         <span class="hexa"></span>
-        <span class="flag">«نرم افزار اندروید «آردا، دنیای تالکین</span>
+        <span class="flag">نرم افزار اندروید «آردا، دنیای تالکین»</span>
         <span class="time-wrapper"><span class="time">٢٨ مهر ١٣٩٧</span></span>
       </div>
       <div class="desc">انتشار عمومی نرم‌افزار آندروید اختصاصی وب‌گاه آردا که از این پس می‌توانید تمامی اطلاعات و محتوای این وب‌گاه را در تلفن هوشمند خود در همه‌جا به همراه داشته باشید <br><br> <a href="https://arda.ir/arda-android-app/" target="_blank" rel="noopener">کسب اطلاعات بیشتر و دانلود</a></div>
@@ -1114,7 +1115,7 @@
     <div class="direction-l">
       <div class="flag-wrapper">
         <span class="hexa"></span>
-        <span class="flag">«زیرنویس فیلم «شاخ گوندور</span>
+        <span class="flag">زیرنویس فیلم «شاخ گوندور»</span>
         <span class="time-wrapper"><span class="time">۷ مهر ۱۳۹۹</span></span>
       </div>
       <div class="desc">انتشار زیرنویس فارسی آردا برای فیلم کوتاه طرفداری «شاخ گوندور» که مربوط به زمان پیش از شکل‌گیری مملکت روهان است <br><br> <a href="https://arda.ir/horn-of-gondor-fanfilm/" target="_blank" rel="noopener">مشاهده فیلم «شاخ گوندور» با زیرنویس فارسی</a></div>
@@ -1161,7 +1162,7 @@
         <span class="flag">زیرنویس مستند پژوهشی درباره تالکین</span>
         <span class="time-wrapper"><span class="time">۳۰ اسفند ۱۳۹۹</span></span>
       </div>
-      <div class="desc">مستندی ناب و دیدنی با نام <span dir="ltr">J.R.R.T.: A Film Portrait of J.R.R. Tolkien</span> که در سال ۱۹۹۶ انتشار یافته بود و توسط جودی دِنچ روایت می‌شود.<br> این مستند منحصربه‌فرد، شامل نکاتی کمتر شنیده شده ولی دارای اهمیت بسیار، سعی دارد با کنکاش در زندگی و آثار جان رونالد روئل تالکین، با کمک فرزندان او، دوستان، آشنایان، اساتید دانشگاهی و محققین برجسته، و حتی ملکه دانمارک، پرده از موضوعاتی جذاب نظیر چگونگی ساخت داستان، فلسفه، دلیل ماندگاری آنها و درس‌های آن بردارد. <br><br> <a href="https://arda.ir/a-film-portrait-of-jrr-tolkien/" target="_blank" rel="noopener">مشاهده این مستند به صورت آنلاین یا دانلود از آپارات</a></div>
+      <div class="desc">مستندی ناب و دیدنی با نام <span dir="ltr" lang="en">J.R.R.T.: A Film Portrait of J.R.R. Tolkien</span> که در سال ۱۹۹۶ انتشار یافته بود و توسط جودی دِنچ روایت می‌شود.<br> این مستند منحصربه‌فرد، شامل نکاتی کمتر شنیده شده ولی دارای اهمیت بسیار، سعی دارد با کنکاش در زندگی و آثار جان رونالد روئل تالکین، با کمک فرزندان او، دوستان، آشنایان، اساتید دانشگاهی و محققین برجسته، و حتی ملکه دانمارک، پرده از موضوعاتی جذاب نظیر چگونگی ساخت داستان، فلسفه، دلیل ماندگاری آنها و درس‌های آن بردارد. <br><br> <a href="https://arda.ir/a-film-portrait-of-jrr-tolkien/" target="_blank" rel="noopener">مشاهده این مستند به صورت آنلاین یا دانلود از آپارات</a></div>
     </div>
   </li>
   <!-- Item -->
@@ -1180,7 +1181,7 @@
     <div class="direction-l">
       <div class="flag-wrapper">
         <span class="hexa"></span>
-        <span class="flag">«زیرنویس فیلم «هالیفیرین</span>
+        <span class="flag">زیرنویس فیلم «هالیفیرین»</span>
         <span class="time-wrapper"><span class="time">۲۷ فروردین ۱۴۰۰</span></span>
       </div>
       <div class="desc">انتشار زیرنویس فارسی آردا برای فیلم کوتاه طرفداری «هالیفیرین: کوه مقدس» که اتفاقات پیش از روشن شدن فانوس‌های گوندور را در زمان جنگ حلقه بازگو می‌کند <br><br> <a href="https://arda.ir/halifirien-fanfilm/" target="_blank" rel="noopener">مشاهده فیلم «هالیفیرین» با زیرنویس فارسی</a></div>
@@ -1191,7 +1192,7 @@
     <div class="direction-r">
       <div class="flag-wrapper">
         <span class="hexa"></span>
-        <span class="flag">«زیرنویس انیمیشن کوتاه «هابیت</span>
+        <span class="flag">زیرنویس انیمیشن کوتاه «هابیت»</span>
         <span class="time-wrapper"><span class="time">۱۰ اردیبهشت ۱۴۰۰</span></span>
       </div>
       <div class="desc">انیمیشن هابیت (۱۹۶۶)، یک انیمیشن کوتاه و فراموش شده است که تا پیش از بازپیدا شدنش، تنها توسط عده انگشت‌شمار و بنیاد تالکین دیده شده بود و هدف اصلی آن نه اقتباسی وفادار، بلکه هدفی تاریک‌تر در پشت آن بود: تمدید قرارداد حق ساخت و فروش آن به قیمت بسیار بالاتر! <br><br> <a href="https://arda.ir/the-hobbit-1966-film/" target="_blank" rel="noopener">مشاهده انیمیشن کوتاه «هابیت» با زیرنویس فارسی</a></div>
@@ -1271,7 +1272,7 @@
         <span class="flag">ترجمه بخشی از تاریخ سرزمین میانه</span>
         <span class="time-wrapper"><span class="time">۲۹ مرداد ۱۴۰۰</span></span>
       </div>
-      <div class="desc">‌مباحثه طولانی میان والار که در پی عدم رضایت میریل برای بازگشت و زندگی دوباره با فینوه و خواست فینوه برای ازدواج دوباره برگزار شده بود، برگرفته از جلد دهم کتاب تاریخ سرزمین میانه <br><br> <a href="https://arda.ir/of-finwe-and-miriel/" target="_blank" rel="noopener">دانلود این داستان</a></div>
+      <div class="desc">مباحثه طولانی میان والار که در پی عدم رضایت میریل برای بازگشت و زندگی دوباره با فینوه و خواست فینوه برای ازدواج دوباره برگزار شده بود، برگرفته از جلد دهم کتاب تاریخ سرزمین میانه <br><br> <a href="https://arda.ir/of-finwe-and-miriel/" target="_blank" rel="noopener">دانلود این داستان</a></div>
     </div>
   </li>
 <!-- Item -->
@@ -1282,7 +1283,7 @@
         <span class="flag">ترجمه بخشی از تاریخ سرزمین میانه</span>
         <span class="time-wrapper"><span class="time">۱۲ شهریور ۱۴۰۰</span></span>
       </div>
-      <div class="desc">‌ترجمه ضمیمه بخش دوم از جلد دوازدهم تاریخ سرزمین میانه: مردمان سرزمین میانه. محتویات این بخش از داستان شامل اسامی پدری و مادری پسران فئانور و نیز در ادامه روایتی منتشر نشده در سیلماریلیون است: تقدیر شوم آمرود؛ کوچک‌ترین پسر فئانور در لوسگار <br><br> <a href="https://arda.ir/names-of-sons-of-feanor-with-fate-of-amrod-legend/" target="_blank" rel="noopener">خواندن این بخش از داستان</a></div>
+      <div class="desc">ترجمه ضمیمه بخش دوم از جلد دوازدهم تاریخ سرزمین میانه: مردمان سرزمین میانه. محتویات این بخش از داستان شامل اسامی پدری و مادری پسران فئانور و نیز در ادامه روایتی منتشر نشده در سیلماریلیون است: تقدیر شوم آمرود؛ کوچک‌ترین پسر فئانور در لوسگار <br><br> <a href="https://arda.ir/names-of-sons-of-feanor-with-fate-of-amrod-legend/" target="_blank" rel="noopener">خواندن این بخش از داستان</a></div>
     </div>
   </li>
 <!-- Item -->
@@ -1315,7 +1316,7 @@
         <span class="flag">بیستمین سالگرد اکران یاران حلقه</span>
         <span class="time-wrapper"><span class="time">۲۸ آذر ۱۴۰۰</span></span>
       </div>
-      <div class="desc">‌گفت‌وگوی زنده به مناسبت ۲۰مین سالگرد اکران فیلم ارباب حلقه‌ها: یاران حلقه در کلاب‌هاوس <br><br> <a href="https://arda.ir/ardatalk-podcast/" target="_blank" rel="noopener">شنیدن این جلسه ضبط‌شده</a></div>
+      <div class="desc">گفت‌وگوی زنده به مناسبت ۲۰مین سالگرد اکران فیلم ارباب حلقه‌ها: یاران حلقه در کلاب‌هاوس <br><br> <a href="https://arda.ir/ardatalk-podcast/" target="_blank" rel="noopener">شنیدن این جلسه ضبط‌شده</a></div>
     </div>
   </li>
 <!-- Item -->
@@ -1326,7 +1327,7 @@
         <span class="flag">زیرنویس کنفرانسی در مراسم انجمن تالکین</span>
         <span class="time-wrapper"><span class="time">۱۳ دی ۱۴۰۰</span></span>
       </div>
-      <div class="desc">‌ویدیو ارائه کنفرانس «پیش‌آگاهی حماسی ملهم از ادبیات قرون وسطی در فرزندان هورین» در مراسم پنجاهمین سالگرد تاسیس انجمن تالکین توسط سید ابراهیم تقوی با زیرنویس فارسی <br><br> <a href="https://arda.ir/epic-anticipation-in-jrr-tolkien-the-children-of-hurin-in-the-context-of-german-medieval-literature/" target="_blank" rel="noopener">کسب اطلاعات بیشتر و مشاهده ویدیو</a></div>
+      <div class="desc">ویدیو ارائه کنفرانس «پیش‌آگاهی حماسی ملهم از ادبیات قرون وسطی در فرزندان هورین» در مراسم پنجاهمین سالگرد تاسیس انجمن تالکین توسط سید ابراهیم تقوی با زیرنویس فارسی <br><br> <a href="https://arda.ir/epic-anticipation-in-jrr-tolkien-the-children-of-hurin-in-the-context-of-german-medieval-literature/" target="_blank" rel="noopener">کسب اطلاعات بیشتر و مشاهده ویدیو</a></div>
     </div>
   </li>
 <!-- Item -->
@@ -1337,7 +1338,7 @@
         <span class="flag">آغاز به کار تقویم آردا در تلگرام</span>
         <span class="time-wrapper"><span class="time">۱۹ دی ۱۴۰۰</span></span>
       </div>
-      <div class="desc">‌تقویم آردا تقویمی روزانه مربوط به وقایع دنیای ارباب حلقه‌ها، هابیت، سیلماریلیون، قصه‌های ناتمام، سقوط گوندولین و دیگر آثار جی. آر. آر. تالکین و اقتباس‌های آن است که شما می‌توانید در طول هر روز مناسبت‌های مهم ذکر شده در دوران سوم آثار تالکین و تواریخ مهم دیگر نظیر سالروز تولد یا مرگ افراد یا انتشار کتاب‌ها یا فیلم‌های اقتباسی مربوط به رشته‌افسانه که مربوط به آن روز هستند را در آنجا مشاهده کنید. محتوای این تقویم به صورت خودکار توسط یک ربات ارسال می‌شود <br><br> <a href="https://t.me/ArdaCalendar" target="_blank" rel="nofollow noopener">تقویم آردا - وقایع دنیای تالکین در تلگرام</a></div>
+      <div class="desc">تقویم آردا تقویمی روزانه مربوط به وقایع دنیای ارباب حلقه‌ها، هابیت، سیلماریلیون، قصه‌های ناتمام، سقوط گوندولین و دیگر آثار جی. آر. آر. تالکین و اقتباس‌های آن است که شما می‌توانید در طول هر روز مناسبت‌های مهم ذکر شده در دوران سوم آثار تالکین و تواریخ مهم دیگر نظیر سالروز تولد یا مرگ افراد یا انتشار کتاب‌ها یا فیلم‌های اقتباسی مربوط به رشته‌افسانه که مربوط به آن روز هستند را در آنجا مشاهده کنید. محتوای این تقویم به صورت خودکار توسط یک ربات ارسال می‌شود <br><br> <a href="https://t.me/ArdaCalendar" target="_blank" rel="nofollow noopener">تقویم آردا - وقایع دنیای تالکین در تلگرام</a></div>
     </div>
   </li>
 <!-- Item -->
@@ -1348,7 +1349,7 @@
         <span class="flag">ترجمه بخشی از تاریخ سرزمین میانه</span>
         <span class="time-wrapper"><span class="time">۳ بهمن ۱۴۰۰</span></span>
       </div>
-      <div class="desc">‌درباره گیردان کشتی‌ساز مطالبی مختصر و جالب در جلد دوازدهم تاریخ سرزمین‌میانه (مردمان سرزمین میانه) آمده است که به فارسی برایتان ترجمه شده است <br><br> <a href="https://arda.ir/of-cirdan-the-shipwright/" target="_blank" rel="noopener">خواندن این بخش از داستان</a></div>
+      <div class="desc">درباره گیردان کشتی‌ساز مطالبی مختصر و جالب در جلد دوازدهم تاریخ سرزمین‌میانه (مردمان سرزمین میانه) آمده است که به فارسی برایتان ترجمه شده است <br><br> <a href="https://arda.ir/of-cirdan-the-shipwright/" target="_blank" rel="noopener">خواندن این بخش از داستان</a></div>
     </div>
   </li>
 <!-- Item -->
@@ -1381,7 +1382,7 @@
         <span class="flag">ترجمه بخشی از تاریخ سرزمین میانه</span>
         <span class="time-wrapper"><span class="time">۶ اسفند ۱۴۰۰</span></span>
       </div>
-      <div class="desc">‌آخرین نوشته‌ها مجموعه‌ی کوچکی از دست‌نوشته‌های بسیار قدیمی جی. آر. آر. تالکین در اواخر عمر است که به عنوان فصلی از جلد دوازدهم تاریخ سرزمین میانه، مردمان سرزمین میانه، به چاپ رسیده است و شامل نکاتی ناگفته و مهم درباره «گلورفیندل»، «پنج ساحر» و «گیردان» است که در وب‌گاه آردا به فارسی بازگردانی شده است <br><br> <a href="https://arda.ir/last-writings/" target="_blank" rel="noopener">خواندن این بخش از کتاب تاریخ سرزمین میانه</a></div>
+      <div class="desc">آخرین نوشته‌ها مجموعه‌ی کوچکی از دست‌نوشته‌های بسیار قدیمی جی. آر. آر. تالکین در اواخر عمر است که به عنوان فصلی از جلد دوازدهم تاریخ سرزمین میانه، مردمان سرزمین میانه، به چاپ رسیده است و شامل نکاتی ناگفته و مهم درباره «گلورفیندل»، «پنج ساحر» و «گیردان» است که در وب‌گاه آردا به فارسی بازگردانی شده است <br><br> <a href="https://arda.ir/last-writings/" target="_blank" rel="noopener">خواندن این بخش از کتاب تاریخ سرزمین میانه</a></div>
     </div>
   </li>
 <!-- Item -->
@@ -1403,7 +1404,7 @@
         <span class="flag">ترجمه بخشی از سرشت سرزمین میانه</span>
         <span class="time-wrapper"><span class="time">۲ فروردین ۱۴۰۱</span></span>
       </div>
-      <div class="desc">‌مطلب درون لینک زیر ترجمه‌ای از فصل «مقیاس‌های زمانی و نرخ‌های رشد» از کتاب «سرشت سرزمین میانه» است که در سال ۲۰۲۱ منتشر شد. این کتاب مجموعه‌ای از نوشته‌های تا به حال منتشر نشده از جی.آر.آر. تالکین را شامل می‌شود که توسط «کارل اف. هاستتر» ویرایش شده است. متن زیر به بررسی تفاوت گذر زمان از دید الف‌ها و انسان‌ها در نقاط مختلف جهان آردا و دوران‌های مختلف تاریخ رشته‌افسانه می‌پردازد. سن چند شخصیت مثل گالادریل، الروند، کله‌بریان، آرون و آراگورن نیز به عنوان مثال با توجه به این مقیاس‌های زمانی بررسی شده است. <br><br> <a href="https://arda.ir/tolkien-character-age-compared-to-humans/" target="_blank" rel="noopener">خواندن این بخش از کتاب سرشت سرزمین میانه</a></div>
+      <div class="desc">مطلب درون لینک زیر ترجمه‌ای از فصل «مقیاس‌های زمانی و نرخ‌های رشد» از کتاب «سرشت سرزمین میانه» است که در سال ۲۰۲۱ منتشر شد. این کتاب مجموعه‌ای از نوشته‌های تا به حال منتشر نشده از جی.آر.آر. تالکین را شامل می‌شود که توسط «کارل اف. هاستتر» ویرایش شده است. متن زیر به بررسی تفاوت گذر زمان از دید الف‌ها و انسان‌ها در نقاط مختلف جهان آردا و دوران‌های مختلف تاریخ رشته‌افسانه می‌پردازد. سن چند شخصیت مثل گالادریل، الروند، کله‌بریان، آرون و آراگورن نیز به عنوان مثال با توجه به این مقیاس‌های زمانی بررسی شده است. <br><br> <a href="https://arda.ir/tolkien-character-age-compared-to-humans/" target="_blank" rel="noopener">خواندن این بخش از کتاب سرشت سرزمین میانه</a></div>
     </div>
   </li>
 <!-- Item -->
@@ -1414,7 +1415,7 @@
         <span class="flag">نسخه جدید گُذارِ تالکین</span>
         <span class="time-wrapper"><span class="time">۶ فروردین ۱۴۰۱</span></span>
       </div>
-      <div class="desc">‌‌در این صفحه مهم‌ترین وقایع زندگی و آثار منتشره جی. آر. آر. تالکین، خالق سرزمین میانه، به صورت یک سیر زمانی با تصاویری جذاب گرداوری شده است. <br><br> <a href="https://arda.ir/tolkientour/" target="_blank" rel="noopener">مشاهده گُذارِ تالکین</a>
+      <div class="desc">در این صفحه مهم‌ترین وقایع زندگی و آثار منتشره جی. آر. آر. تالکین، خالق سرزمین میانه، به صورت یک سیر زمانی با تصاویری جذاب گرداوری شده است. <br><br> <a href="https://arda.ir/tolkientour/" target="_blank" rel="noopener">مشاهده گُذارِ تالکین</a>
 </div>
     </div>
   </li>
@@ -1426,7 +1427,7 @@
         <span class="flag">شش هزار دنبال کننده صفحه اینستاگرام</span>
         <span class="time-wrapper"><span class="time">۷ تیر ۱۴۰۱</span></span>
       </div>
-      <div class="desc">‌عبور صفحه اینستاگرام آردا از شش هزار دنبال کننده</div>
+      <div class="desc">عبور صفحه اینستاگرام آردا از شش هزار دنبال کننده</div>
     </div>
   </li>
 <!-- Item -->
@@ -1437,7 +1438,7 @@
         <span class="flag">زیرنویس سریال حلقه‌های قدرت</span>
         <span class="time-wrapper"><span class="time">۱۱ شهریور ۱۴۰۱</span></span>
       </div>
-      <div class="desc">‌‌انتشار هفتگی زیرنویس فارسی اختصاصی آردا برای قسمت‌های فصل اول سریال «ارباب حلقه‌ها: حلقه‌های قدرت» با توضیحات اضافه و منطبق بر کتب تالکین. <br><br> <a href="https://usrt.ir/lotrrops1sub" target="_blank" rel="nofollow noopener">زیرنویس اختصاصی آردا برای فصل اول سریال ارباب حلقه‌ها: حلقه‌های قدرت</a></div>
+      <div class="desc">انتشار هفتگی زیرنویس فارسی اختصاصی آردا برای قسمت‌های فصل اول سریال «ارباب حلقه‌ها: حلقه‌های قدرت» با توضیحات اضافه و منطبق بر کتب تالکین. <br><br> <a href="https://usrt.ir/lotrrops1sub" target="_blank" rel="nofollow noopener">زیرنویس اختصاصی آردا برای فصل اول سریال ارباب حلقه‌ها: حلقه‌های قدرت</a></div>
     </div>
   </li>
 <!-- Item -->
@@ -1448,7 +1449,7 @@
         <span class="flag">چهار هزار دنبال کننده کانال تلگرام</span>
         <span class="time-wrapper"><span class="time">۱۱ شهریور ۱۴۰۱</span></span>
       </div>
-      <div class="desc">‌عبور کانال تلگرام آردا از چهار هزار دنبال کننده</div>
+      <div class="desc">عبور کانال تلگرام آردا از چهار هزار دنبال کننده</div>
     </div>
   </li>
 <!-- Item -->
@@ -1459,7 +1460,7 @@
         <span class="flag">پنج هزار دنبال کننده کانال تلگرام</span>
         <span class="time-wrapper"><span class="time">۱۸ شهریور ۱۴۰۱</span></span>
       </div>
-      <div class="desc">‌عبور کانال تلگرام آردا از پنج هزار دنبال کننده</div>
+      <div class="desc">عبور کانال تلگرام آردا از پنج هزار دنبال کننده</div>
     </div>
   </li>
 <!-- Item -->
@@ -1470,7 +1471,7 @@
         <span class="flag">مسدود شدن صفحه اینستاگرام آردا</span>
         <span class="time-wrapper"><span class="time">۲۱ شهریور ۱۴۰۱</span></span>
       </div>
-      <div class="desc">‌مسدود شدن صفحه اینستاگرام آردا به دلایل اعلام کپی‌رایت با ارسال تصاویر سریال! متأسفانه مکاتبات طولانی با اینستاگرام نتیجه نداد و صفحه نخست اینستاگرام آردا پس از بیش از 7 سال فعالیت برای همیشه از دست رفت. <br><br> <a href="https://instagram.com/ardadotir/" target="_blank" rel="nofollow noopener">صفحه اینستاگرام جدید آردا <bdi>ardadotir@</bdi></a></div>
+      <div class="desc">مسدود شدن صفحه اینستاگرام آردا به دلایل اعلام کپی‌رایت با ارسال تصاویر سریال! متأسفانه مکاتبات طولانی با اینستاگرام نتیجه نداد و صفحه نخست اینستاگرام آردا پس از بیش از ۷ سال فعالیت برای همیشه از دست رفت. <br><br> <a href="https://instagram.com/ardadotir/" target="_blank" rel="nofollow noopener">صفحه اینستاگرام جدید آردا <bdi lang="en">ardadotir@</bdi></a></div>
     </div>
   </li>
 <!-- Item -->
@@ -1481,7 +1482,7 @@
         <span class="flag">شش هزار دنبال کننده کانال تلگرام</span>
         <span class="time-wrapper"><span class="time">۱ مهر ۱۴۰۱</span></span>
       </div>
-      <div class="desc">‌عبور کانال تلگرام آردا از شش هزار دنبال کننده</div>
+      <div class="desc">عبور کانال تلگرام آردا از شش هزار دنبال کننده</div>
     </div>
   </li>
 <!-- Item -->
@@ -1489,10 +1490,10 @@
     <div class="direction-l">
       <div class="flag-wrapper">
         <span class="hexa"></span>
-        <span class="flag">«بخشی از ترجمه کتاب «سقوط نومه‌نور</span>
+        <span class="flag">بخشی از ترجمه کتاب «سقوط نومه‌نور»</span>
         <span class="time-wrapper"><span class="time">۱۹ آبان ۱۴۰۱</span></span>
       </div>
-      <div class="desc">‌‌‌ترجمه فارسی اولیه ۴۰ صفحه از کتاب جدید تالکین به نام «سقوط نومه‌نور» که به صورت اختصاصی توسط مترجمین این اثر همزمان با انتشار جهانی کتاب در اختیار وب‌گاه آردا گرفته است. <br><br> <a href="https://arda.ir/sdm_downloads/fall-of-numenor/" target="_blank" rel="noopener">دانلود ترجمه فارسی ۴۰ صفحه از کتاب «سقوط نومه‌نور»</a></div>
+      <div class="desc">ترجمه فارسی اولیه ۴۰ صفحه از کتاب جدید تالکین به نام «سقوط نومه‌نور» که به صورت اختصاصی توسط مترجمین این اثر همزمان با انتشار جهانی کتاب در اختیار وب‌گاه آردا گرفته است. <br><br> <a href="https://arda.ir/sdm_downloads/fall-of-numenor/" target="_blank" rel="noopener">دانلود ترجمه فارسی ۴۰ صفحه از کتاب «سقوط نومه‌نور»</a></div>
     </div>
   </li>
 <!-- Item -->
@@ -1503,7 +1504,7 @@
         <span class="flag">ترجمه بخشی از تاریخ سرزمین میانه</span>
         <span class="time-wrapper"><span class="time">۸ بهمن ۱۴۰۱</span></span>
       </div>
-      <div class="desc">‌‌حدیث شهادت فینوه شاه نولدور که به صورت مفصل‌تر از سیلماریلیون در جلد دهم تاریخ سرزمین‌میانه (حلقۀ مورگوت) آمده است که به فارسی برایتان ترجمه شده است <br><br> <a href="https://arda.ir/of-death-of-finwe/" target="_blank" rel="noopener">خواندن این بخش از داستان</a></div>
+      <div class="desc">حدیث شهادت فینوه شاه نولدور که به صورت مفصل‌تر از سیلماریلیون در جلد دهم تاریخ سرزمین‌میانه (حلقۀ مورگوت) آمده است که به فارسی برایتان ترجمه شده است <br><br> <a href="https://arda.ir/of-death-of-finwe/" target="_blank" rel="noopener">خواندن این بخش از داستان</a></div>
     </div>
   </li>
 <!-- Item -->
@@ -1514,7 +1515,7 @@
         <span class="flag">یک هزار دنبال کننده صفحه توییتر</span>
         <span class="time-wrapper"><span class="time">۶ اسفند ۱۴۰۱</span></span>
       </div>
-      <div class="desc">‌عبور صفحه توییتر آردا از یک هزار دنبال کننده</div>
+      <div class="desc">عبور صفحه توییتر آردا از یک هزار دنبال کننده</div>
     </div>
   </li>
 <!-- Item -->
@@ -1525,7 +1526,7 @@
         <span class="flag">آغاز به کار تقویم آردا در توییتر</span>
         <span class="time-wrapper"><span class="time">۱۳ اسفند ۱۴۰۱</span></span>
       </div>
-      <div class="desc">‌تقویم آردا تقویمی روزانه مربوط به وقایع دنیای ارباب حلقه‌ها، هابیت، سیلماریلیون، قصه‌های ناتمام، سقوط گوندولین و دیگر آثار جی. آر. آر. تالکین و اقتباس‌های آن است که شما می‌توانید در طول هر روز مناسبت‌های مهم ذکر شده در دوران سوم آثار تالکین و تواریخ مهم دیگر نظیر سالروز تولد یا مرگ افراد یا انتشار کتاب‌ها یا فیلم‌های اقتباسی مربوط به رشته‌افسانه که مربوط به آن روز هستند را در آنجا مشاهده کنید. محتوای این تقویم به صورت خودکار توسط یک ربات ارسال می‌شود <br><br> <a href="https://twitter.com/ArdaCalendar" target="_blank" rel="nofollow noopener">تقویم آردا - وقایع دنیای تالکین در توییتر</a></div>
+      <div class="desc">تقویم آردا تقویمی روزانه مربوط به وقایع دنیای ارباب حلقه‌ها، هابیت، سیلماریلیون، قصه‌های ناتمام، سقوط گوندولین و دیگر آثار جی. آر. آر. تالکین و اقتباس‌های آن است که شما می‌توانید در طول هر روز مناسبت‌های مهم ذکر شده در دوران سوم آثار تالکین و تواریخ مهم دیگر نظیر سالروز تولد یا مرگ افراد یا انتشار کتاب‌ها یا فیلم‌های اقتباسی مربوط به رشته‌افسانه که مربوط به آن روز هستند را در آنجا مشاهده کنید. محتوای این تقویم به صورت خودکار توسط یک ربات ارسال می‌شود <br><br> <a href="https://twitter.com/ArdaCalendar" target="_blank" rel="nofollow noopener">تقویم آردا - وقایع دنیای تالکین در توییتر</a></div>
     </div>
   </li>
 <!-- Item -->
@@ -1536,7 +1537,7 @@
       <span class="flag">مدخل فرهنگنامه آردا ۳۰۰۰</span>
       <span class="time-wrapper"><span class="time">۲۸ اسفند ۱۴۰۱</span></span>
     </div>
-    <div class="desc">‌عبور مداخل فرهنگ‌نامه بزرگ آردا از ۳۰۰۰ عدد. این فرهنگ‌نامه مجموعه مقالاتی پیرامون شخصیت‌ها، رخدادها، مکان‌ها و زمان‌های یاد شده دررشته‌افسانه‌ای است که به قلم توانای جان رونالد روئل تالکین پدید آمده‌اند. <br><br> <a href="https://arda.ir/encyclopediaofarda/" target="_blank" rel="noopener">فرهنگنامه بزرگ آردا</a></div>
+    <div class="desc">عبور مداخل فرهنگ‌نامه بزرگ آردا از ۳۰۰۰ عدد. این فرهنگ‌نامه مجموعه مقالاتی پیرامون شخصیت‌ها، رخدادها، مکان‌ها و زمان‌های یاد شده در رشته‌افسانه‌ای است که به قلم توانای جان رونالد روئل تالکین پدید آمده‌اند. <br><br> <a href="https://arda.ir/encyclopediaofarda/" target="_blank" rel="noopener">فرهنگنامه بزرگ آردا</a></div>
   </div>
 </li>
 <!-- Item -->
@@ -1547,7 +1548,7 @@
       <span class="flag">مراسم شبی در سرزمین میانه</span>
       <span class="time-wrapper"><span class="time">۶ خرداد ۱۴۰۴</span></span>
     </div>
-    <div class="desc">‌برگزاری مراسم  «شبی در سرزمین میانه» با حضور رضا علیزاده و محمدحسین شکوهی، مترجمان رشته افسانه‌ جی.آر.آر. تالکین در ایران، با همکاری نشر روزنه، به بهانه انتشار نسخه پالتویی ترجمه فارسی کتاب برن و لوتین. <br><br> <a href="https://arda.ir/a-night-in-middle-earth-event-report/" target="_blank" rel="noopener">گزارش مراسم «شبی در سرزمین میانه»</a></div>
+    <div class="desc">برگزاری مراسم «شبی در سرزمین میانه» با حضور رضا علیزاده و محمدحسین شکوهی، مترجمان رشته افسانه‌ جی.آر.آر. تالکین در ایران، با همکاری نشر روزنه، به بهانه انتشار نسخه پالتویی ترجمه فارسی کتاب برن و لوتین. <br><br> <a href="https://arda.ir/a-night-in-middle-earth-event-report/" target="_blank" rel="noopener">گزارش مراسم «شبی در سرزمین میانه»</a></div>
   </div>
 </li>
 <!-- Item -->
@@ -1558,7 +1559,7 @@
       <span class="flag">ترجمه بخشی از تاریخ سرزمین میانه</span>
       <span class="time-wrapper"><span class="time">۱۷ مهر ۱۴۰۵</span></span>
     </div>
-    <div class="desc">‌‌یادداشتی بر انگیزه‌ها در سیلماریلیون که جی. آر. آر. تالکین در این یادداشت با نگاهی روانشناختی و متافیزیکی سعی در توضیح و چرایی علت رفتار قدرتمندترین شخصیت‌های داستان سیلماریلیون نظیر ملکور، والار و سائورون دارد و اینکه اهداف اصلی آنان بر چه اساس شکل گرفته است که به فارسی برایتان ترجمه شده است <br><br> <a href="https://arda.ir/notes-on-motives-in-the-silmarillion-farsi-translation/" target="_blank" rel="noopener">خواندن این ترجمه</a></div>
+    <div class="desc">یادداشتی بر انگیزه‌ها در سیلماریلیون که جی. آر. آر. تالکین در این یادداشت با نگاهی روانشناختی و متافیزیکی سعی در توضیح و چرایی علت رفتار قدرتمندترین شخصیت‌های داستان سیلماریلیون نظیر ملکور، والار و سائورون دارد و اینکه اهداف اصلی آنان بر چه اساس شکل گرفته است که به فارسی برایتان ترجمه شده است <br><br> <a href="https://arda.ir/notes-on-motives-in-the-silmarillion-farsi-translation/" target="_blank" rel="noopener">خواندن این ترجمه</a></div>
   </div>
 </li>
 <!-- Item -->
@@ -1569,14 +1570,15 @@
       <span class="flag">دو هزار دنبال کننده صفحه توییتر</span>
       <span class="time-wrapper"><span class="time">۶ آذر ۱۴۰۵</span></span>
     </div>
-    <div class="desc">‌‌عبور صفحه توییتر آردا از دو هزار دنبال کننده</div>
+    <div class="desc">عبور صفحه توییتر آردا از دو هزار دنبال کننده</div>
   </div>
 </li>
 
 
 </ul>
+</main>
   
-	<footer dir="rtl">
+	<footer>
     <a href="https://arda.ir" rel="noopener">
     <img src="img/footer-logo.png" width='60' height='60' alt='آردا، دنیای تالکین' title="آردا، دنیای تالکین">
     </a>
@@ -1584,7 +1586,7 @@
 	
 	<div class="credit"><a href="https://github.com/MHShokuhi/Arda.ir-Timeline" target="_blank" rel="nofollow noopener" title="رفتن به صفحه سازنده">GitHub</a></div>
 	
-<a href="#top" class="cd-top js-cd-top" dir="rtl" aria-label="رفتن به بالا">رفتن به بالا</a>	
-<script src="js/main.js"></script> <!-- Resource JavaScript -->
+<a href="#top" class="cd-top js-cd-top" aria-label="رفتن به بالا">رفتن به بالا</a>
+<script src="js/main.js"></script>
 </body>
 </html>
