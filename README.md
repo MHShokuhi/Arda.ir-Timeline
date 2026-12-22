@@ -68,6 +68,8 @@ The validator checks markup nesting, duplicate ids, timeline item structure, str
 
 Static files. The site is served at https://arda.ir/timeline/; deploy only the public files (`index.html`, `css/`, `js/`, `fonts/`, `img/`) to the web root, not `.git/`, `.github/` or `scripts/`.
 
+CSS/JS are cached for 30 days as `immutable`, so bump the `?v=` query in `index.html` on every deploy that changes `css/` or `js/` (currently `?v=20261222`). Otherwise returning visitors keep running old files against the new page.
+
 ## License
 
 - Code: MIT, see `LICENSE` (Copyright (c) 2018 Mohammad H.)
